@@ -1,9 +1,7 @@
-## Relay Message
-
 The dashboard allows you to relay messages either using transaction hash or
 missed message status.
 
-### Relay using transaction hash
+### Relay a message using transaction hash
 
 On the home page, click on the chains dropdown menu and select the **Manual relay**.
 

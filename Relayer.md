@@ -1,5 +1,3 @@
-# Relayers
-
 Admins can manage relayers in the Relayers page. The Relayers page displays a list of all relayers that have been added to the system. Admins can add new relayers, edit existing relayers, and delete relayers from the system.
 
 ## Adding a Relayer

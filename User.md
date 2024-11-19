@@ -1,5 +1,3 @@
-# User
-
 Admins can create, update, and delete users.
 
 The added users can be used for logging into the dashboard and accessing the relayer API.
